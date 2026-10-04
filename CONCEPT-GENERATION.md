@@ -75,11 +75,11 @@
     <td>2</td>
     <td>Processes sensor signal</td>
     <td>
-      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/Arduino%20uno.jpeg" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/arduino%20uno.jpeg" width="100"><br>
       Arduino uno
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/Arduino%20nano.jpeg" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/arduino%20nano.jpeg" width="100"><br>
       Arduino nano
     </td>
     <td>
@@ -87,9 +87,6 @@
       ESP 32
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/raspberry%20pi%20pico.jpeg" width="100"><br>
-      
-<td>
       <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/raspberry%20pi%20pico.jpeg" width="100"><br>
       Raspberry Pi Pico
     </td>
