@@ -143,7 +143,7 @@
       Metal hinge
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_20" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/465d5530c94397952fb7c2b5e3ff0a9d1ddaa57b/Magnetic%20joint.jpeg" width="100"><br>
       Magnetic joint
     </td>
   </tr>
@@ -169,7 +169,7 @@
       MP3 module
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_25" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/465d5530c94397952fb7c2b5e3ff0a9d1ddaa57b/LS2audioDAC%20module.jpeg" width="100"><br>
       LS2AUDIODAC Module
     </td>
   
