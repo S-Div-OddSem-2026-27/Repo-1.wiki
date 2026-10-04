@@ -89,10 +89,12 @@
     <td>
       <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/raspberry%20pi%20pico.jpeg" width="100"><br>
       
-<img width= src="https://github.com/user-attachments/assets/e5a1fb81-1914-4088-be3c-d17f36925e80" />
-
-Raspberry Pi Pico
+<td>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/raspberry%20pi%20pico.jpeg" width="100"><br>
+      Raspberry Pi Pico
     </td>
+
+    
     <td>
       <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/MTSM32%20micro%20controller.jpeg" width="100"><br>
       MTSM32 micro controller
