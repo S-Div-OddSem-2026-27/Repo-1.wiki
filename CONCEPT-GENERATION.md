@@ -26,15 +26,74 @@
 
 
 
-# Concept Generation Matrix
+<table>
+  <!-- Title Row -->
+  <tr>
+    <th colspan="7" align="center">
+      <h3>Activity - 3 : Morphological Chart</h3>
+    </th>
+  </tr>
 
-| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
-| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | Light detection |  ![LDR](https://github.com)<br>LDR sensor
-| Photodiode | Phototransistor | Light sensor module | BH1750 light sensor |
-| **2** | Control unit | Arduino Uno | Arduino Nano | ESP32 | ATmega328P | MTSM32 micro controller |
-| **3** | Wing mechanism | Direct servo joint | Linkage mechanism | Gear Mechanism | Pully mechanism | actuator mechanism |
-| **4** | Wing actuation | SG90 servo | MG90S servo | MG996R servo | DC generated motor | Linear actuator |
-| **5** | Audio response | Buzzer | mini speaker | DFPlayer mini+speaker | MP3 module | LS2AUDIODAC Module |
-| **6** | Power supply | 5V adapter | Power bank | AA battery pack | Rechargeable battery | Hand winding dynamo |
+  <!-- Header Row -->
+  <tr align="center">
+    <th>Serial No.</th>
+    <th>Subfunctions</th>
+    <th>Means 1</th>
+    <th>Means 2</th>
+    <th>Means 3</th>
+    <th>Means 4</th>
+    <th>Means 5</th>
+  </tr>
 
+  <!-- Row 1 -->
+  <tr align="center">
+    <td>1</td>
+    <td>Detects light</td>
+    <td>
+      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/LDR.jpeg?raw=true" width="100"><br>
+      LDR
+    </td>
+    <td>
+      <img src="./photodiode.jpg" width="100"><br>
+      Photodiode
+    </td>
+    <td>
+      <img src="./phototransistor.jpg" width="100"><br>
+      Phototransistor
+    </td>
+    <td>
+      <img src="./light-sensor-module.jpg" width="100"><br>
+      Light sensor module
+    </td>
+    <td>
+      <img src="./bh1750.jpg" width="100"><br>
+      BH1750 light sensor
+    </td>
+  </tr>
+
+  <!-- Row 2 -->
+  <tr align="center">
+    <td>2</td>
+    <td>Processes sensor signal</td>
+    <td>
+      <img src="./arduino-uno.jpg" width="100"><br>
+      Arduino Uno
+    </td>
+    <td>
+      <img src="./arduino-nano.jpg" width="100"><br>
+      Arduino Nano
+    </td>
+    <td>
+      <img src="./esp32.jpg" width="100"><br>
+      ESP 32
+    </td>
+    <td>
+      <img src="./pico.jpg" width="100"><br>
+      Raspberry Pi Pico
+    </td>
+    <td>
+      <img src="./mtsm32.jpg" width="100"><br>
+      MTSM32 micro controller
+    </td>
+  </tr>
+</table>
