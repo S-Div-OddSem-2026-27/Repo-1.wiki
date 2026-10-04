@@ -48,5 +48,3 @@
 
 
 <img width="1113" height="683" alt="flowchart" src="https://github.com/user-attachments/assets/213079f8-a8c2-4de3-b7a6-82694463e146" />
-
-<img width="535" height="257" alt="photodiode" src="https://github.com/user-attachments/assets/8bb60df8-9dd2-4d43-863a-3b31a31c28a0" )
