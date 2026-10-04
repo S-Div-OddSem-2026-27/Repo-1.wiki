@@ -1,6 +1,5 @@
 	
 PROBLEM DEFINITION	
-PROB	
 Objectives :	
 	
 1)Mimic nocturnal survival  mechanics : Replicate a real life bat body structure using lightweight, customized 3D printed	
