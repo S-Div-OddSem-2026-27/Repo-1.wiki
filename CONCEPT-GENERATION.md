@@ -41,3 +41,6 @@
 | **4** | Wing actuation | SG90 servo | MG90S servo | MG996R servo | DC generated motor | Linear actuator |
 | **5** | Audio response | Buzzer | mini speaker | DFPlayer mini+speaker | MP3 module | LS2AUDIODAC Module |
 | **6** | Power supply | 5V adapter | Power bank | AA battery pack | Rechargeable battery | Hand winding dynamo |
+
+
+<img width="1113" height="683" alt="flowchart" src="https://github.com/user-attachments/assets/213079f8-a8c2-4de3-b7a6-82694463e146" />
