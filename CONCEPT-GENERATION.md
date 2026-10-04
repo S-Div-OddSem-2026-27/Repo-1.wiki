@@ -190,11 +190,11 @@
       Power bank
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_29" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/8a00816c5a7df64e1295088dfbe21669112e25b0/usb%20supply.jpeg" width="100"><br>
       USB supply
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_30" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/8a00816c5a7df64e1295088dfbe21669112e25b0/hand%20winding%20dynamo.jpeg" width="100"><br>
       Hand winding dynamo
     </td>
   </tr>
