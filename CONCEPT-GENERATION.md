@@ -85,7 +85,7 @@
     </td>
     <td>
       
-      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/Arduino%20nano.jpeg" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/ESP32.jpeg" width="100"><br>
       ESP 32
     </td>
     <td>
