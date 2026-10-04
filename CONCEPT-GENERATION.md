@@ -214,3 +214,14 @@
 | 4 | Wing actuation | SG90 sevo | MG90s servo | MG996R sevo | DC generated motor | Linear actuator |
 | 5 | Audio response | Buzzer | mini speaker | DFPlayer mini+speaker | MP3 module | LS2AUDIODAC Module |
 | 6 | Power supply | 5V adapter | Power bank | AA battery pack | Rechargeable battery | Hand winding dynamo |
+
+
+
+<br>
+<hr>
+
+<h2 align="center">Activity 2 - Function Tree</h2>
+
+<p align="center">
+  <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/flowchart.jpeg?raw=true" width="800" alt="Function Tree Flowchart">
+</p>
