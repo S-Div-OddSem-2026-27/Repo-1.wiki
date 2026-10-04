@@ -34,17 +34,3 @@
 
 
 
-| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
-| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | Light detection | LDR sensor | <img src="https://github.com" width="100"><br>Photodiode | Phototransistor | Light sensor module | BH1750 light sensor |
-| **2** | Control unit | Arduino Uno | Arduino Nano | ESP32 | ATmega328P | MTSM32 micro controller |
-| **3** | Wing mechanism | Direct servo joint | Linkage mechanism | Gear Mechanism | Pully mechanism | actuator mechanism |
-| **4** | Wing actuation | SG90 servo | MG90S servo | MG996R servo | DC generated motor | Linear actuator |
-| **5** | Audio response | Buzzer | mini speaker | DFPlayer mini+speaker | MP3 module | LS2AUDIODAC Module |
-| **6** | Power supply | 5V adapter | Power bank | AA battery pack | Rechargeable battery | Hand winding dynamo |
-
-
-
-
-
-<img width="1113" height="683" alt="flowchart" src="https://github.com/user-attachments/assets/213079f8-a8c2-4de3-b7a6-82694463e146" />
