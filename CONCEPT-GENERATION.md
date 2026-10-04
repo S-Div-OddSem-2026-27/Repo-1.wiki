@@ -127,19 +127,19 @@
     <td>4</td>
     <td>Connect wings</td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_16" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f8dc91e7997a744391e74b3ba5f495dbf8267a86/pin%20hinge.jpeg" width="100"><br>
       pin hinge
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_17" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f8dc91e7997a744391e74b3ba5f495dbf8267a86/ball%20joint.jpeg" width="100"><br>
       Ball joint
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_18" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f8dc91e7997a744391e74b3ba5f495dbf8267a86/flexible%20joint.jpeg" width="100"><br>
       Flexible joint
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_19" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f8dc91e7997a744391e74b3ba5f495dbf8267a86/metal%20hinge.jpeg" width="100"><br>
       Metal hinge
     </td>
     <td>
