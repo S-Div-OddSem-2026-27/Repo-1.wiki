@@ -25,16 +25,12 @@
 
 
 
+
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | Light detection | <img src="https://github.com" width="90"><br>LDR sensor | <img src="https://github.com" width="90"><br>Photodiode | <img src="https://github.com" width="90"><br>Phototransistor | <img src="https://github.com" width="90"><br>Light sensor module | <img src="https://github.com" width="90"><br>BH1750 light sensor |
-| **2** | Control unit | <img src="URL_HERE" width="90"><br>Arduino Uno | <img src="URL_HERE" width="90"><br>Arduino Nano | <img src="URL_HERE" width="90"><br>ESP32 | <img src="URL_HERE" width="90"><br>ATmega328P | <img src="URL_HERE" width="90"><br>MTSM32 micro controller |
+| **1** | Light detection | ![LDR](https://github.com)<br>LDR sensor | ![Photodiode](https://github.com)<br>Photodiode | ![Phototransistor](https://github.com)<br>Phototransistor | ![Light sensor module](https://github.com)<br>Light sensor module | ![BH1750](https://github.com)<br>BH1750 light sensor |
+| **2** | Control unit | Arduino Uno | Arduino Nano | ESP32 | ATmega328P | MTSM32 micro controller |
 | **3** | Wing mechanism | Direct servo joint | Linkage mechanism | Gear Mechanism | Pully mechanism | actuator mechanism |
-| **4** | Wing actuation | <img src="URL_HERE" width="90"><br>SG90 servo | <img src="URL_HERE" width="90"><br>MG90S servo | <img src="URL_HERE" width="90"><br>MG996R servo | <img src="URL_HERE" width="90"><br>DC generated motor | <img src="URL_HERE" width="90"><br>Linear actuator |
-| **5** | Audio response | <img src="URL_HERE" width="90"><br>Buzzer | <img src="URL_HERE" width="90"><br>mini speaker | <img src="URL_HERE" width="90"><br>DFPlayer mini+speaker | <img src="URL_HERE" width="90"><br>MP3 module | <img src="URL_HERE" width="90"><br>LS2AUDIODAC Module |
-| **6** | Power supply | <img src="URL_HERE" width="90"><br>5V adapter | <img src="URL_HERE" width="90"><br>Power bank | <img src="URL_HERE" width="90"><br>AA battery pack | <img src="URL_HERE" width="90"><br>Rechargeable battery | Hand winding dynamo |
-
-
-
-| **1** | Light detection | ![LDR](https://github.com)<br>LDR sensor | ![Photodiode](https://github.com)<br>Photodiode | ![Phototransistor](https://github.com)<br>Phototransistor | ![Light sensor](https://github.com)<br>Light sensor module | ![BH1750](https://github.com)<br>BH1750 light sensor |
-
+| **4** | Wing actuation | SG90 servo | MG90S servo | MG996R servo | DC generated motor | Linear actuator |
+| **5** | Audio response | Buzzer | mini speaker | DFPlayer mini+speaker | MP3 module | LS2AUDIODAC Module |
+| **6** | Power supply | 5V adapter | Power bank | AA battery pack | Rechargeable battery | Hand winding dynamo |
