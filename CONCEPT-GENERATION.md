@@ -42,7 +42,7 @@
     <th>Means 2</th>
     <th>Means 3</th>
     <th>Means 4</th>
-    <th>Means 5</th>
+    <th>MEANS 5</th>
   </tr>
 
   <!-- Row 1 -->
@@ -54,19 +54,19 @@
       LDR
     </td>
     <td>
-      <img src="./photodiode.jpg" width="100"><br>
-      Photodiode
+      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/photodiode.jpeg?raw=true" width="100"><br>
+      photodiode
     </td>
     <td>
-      <img src="./phototransistor.jpg" width="100"><br>
+      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/Phototransistor.jpeg?raw=true" width="100"><br>
       Phototransistor
     </td>
     <td>
-      <img src="./light-sensor-module.jpg" width="100"><br>
+      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/light%20sensor%20odule.jpeg?raw=true" width="100"><br>
       Light sensor module
     </td>
     <td>
-      <img src="./bh1750.jpg" width="100"><br>
+      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/BH1750%20light%20sensor.jpeg?raw=true" width="100"><br>
       BH1750 light sensor
     </td>
   </tr>
@@ -76,24 +76,102 @@
     <td>2</td>
     <td>Processes sensor signal</td>
     <td>
-      <img src="./arduino-uno.jpg" width="100"><br>
-      Arduino Uno
+      <img src="YOUR_IMAGE_URL_OR_PATH_6" width="100"><br>
+      Arduino uno
     </td>
     <td>
-      <img src="./arduino-nano.jpg" width="100"><br>
-      Arduino Nano
+      <img src="YOUR_IMAGE_URL_OR_PATH_7" width="100"><br>
+      Arduino nano
     </td>
     <td>
-      <img src="./esp32.jpg" width="100"><br>
+      <img src="YOUR_IMAGE_URL_OR_PATH_8" width="100"><br>
       ESP 32
     </td>
     <td>
-      <img src="./pico.jpg" width="100"><br>
+      <img src="YOUR_IMAGE_URL_OR_PATH_9" width="100"><br>
       Raspberry Pi Pico
     </td>
     <td>
-      <img src="./mtsm32.jpg" width="100"><br>
+      <img src="YOUR_IMAGE_URL_OR_PATH_10" width="100"><br>
       MTSM32 micro controller
+    </td>
+  </tr>
+
+  <!-- Row 3 -->
+  <tr align="center">
+    <td>3</td>
+    <td>Move the vampire wings</td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_11" width="100"><br>
+      DC geared motor
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_12" width="100"><br>
+      Servo motor
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_13" width="100"><br>
+      Stepper motor
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_14" width="100"><br>
+      Continuous rotation servo
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_15" width="100"><br>
+      Linear actuator
+    </td>
+  </tr>
+
+  <!-- Row 4 -->
+  <tr align="center">
+    <td>4</td>
+    <td>Connect wings</td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_16" width="100"><br>
+      pin hinge
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_17" width="100"><br>
+      Ball joint
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_18" width="100"><br>
+      Flexible joint
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_19" width="100"><br>
+      Metal hinge
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_20" width="100"><br>
+      Magnetic joint
+    </td>
+  </tr>
+
+  <!-- Row 5 -->
+  <tr align="center">
+    <td>5</td>
+    <td>Give voice response</td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_21" width="100"><br>
+      DFPlayer mini + speaker
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_22" width="100"><br>
+      Buzzer
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_23" width="100"><br>
+      Voice module
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_24" width="100"><br>
+      MP3 module
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_25" width="100"><br>
+      LS2AUDIODAC Module
     </td>
   </tr>
 </table>
