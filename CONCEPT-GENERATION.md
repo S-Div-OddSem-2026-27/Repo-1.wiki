@@ -25,7 +25,6 @@
 
 
 
-
 <table>
   <!-- Title Row -->
   <tr>
@@ -50,23 +49,23 @@
     <td>1</td>
     <td>Detects light</td>
     <td>
-      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/LDR.jpeg?raw=true" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/5a9f917e73fb97f8da3d0059cff0688312a98b72/LDR.jpeg" width="100"><br>
       LDR
     </td>
     <td>
-      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/photodiode.jpeg?raw=true" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/5a9f917e73fb97f8da3d0059cff0688312a98b72/photodiode.jpeg" width="100"><br>
       photodiode
     </td>
     <td>
-      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/Phototransistor.jpeg?raw=true" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/5a9f917e73fb97f8da3d0059cff0688312a98b72/Phototransistor.jpeg" width="100"><br>
       Phototransistor
     </td>
     <td>
-      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/light%20sensor%20odule.jpeg?raw=true" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/5a9f917e73fb97f8da3d0059cff0688312a98b72/light%20sensor%20odule.jpeg" width="100"><br>
       Light sensor module
     </td>
     <td>
-      <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/main/BH1750%20light%20sensor.jpeg?raw=true" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/5a9f917e73fb97f8da3d0059cff0688312a98b72/BH1750%20light%20sensor.jpeg" width="100"><br>
       BH1750 light sensor
     </td>
   </tr>
@@ -76,16 +75,15 @@
     <td>2</td>
     <td>Processes sensor signal</td>
     <td>
-      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/Arduino%20uno.jpeg" width="100"><br>
+      <img src="YOUR_IMAGE_URL_OR_PATH_6" width="100"><br>
       Arduino uno
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/Arduino%20uno.jpeg" width="100"><br>
+      <img src="YOUR_IMAGE_URL_OR_PATH_7" width="100"><br>
       Arduino nano
     </td>
     <td>
-      
-      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/ESP32.jpeg" width="100"><br>
+      <img src="YOUR_IMAGE_URL_OR_PATH_8" width="100"><br>
       ESP 32
     </td>
     <td>
