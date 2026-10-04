@@ -101,23 +101,23 @@
     <td>3</td>
     <td>Move the vampire wings</td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_11" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/c37bf1e3c1ecc355c3642afabaa603b204107cb3/DC%20generated%20motor.jpeg" width="100"><br>
       DC geared motor
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_12" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/c88c1b5c397bcd14cd3126a61d15efe68804450e/servo%20motor.jpeg" width="100"><br>
       Servo motor
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_13" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/c37bf1e3c1ecc355c3642afabaa603b204107cb3/Stepper%20motor.jpeg" width="100"><br>
       Stepper motor
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_14" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/c37bf1e3c1ecc355c3642afabaa603b204107cb3/Continuous%20rotation%20servo.jpeg" width="100"><br>
       Continuous rotation servo
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_15" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/c37bf1e3c1ecc355c3642afabaa603b204107cb3/Linear%20actuator.jpeg" width="100"><br>
       Linear actuator
     </td>
   </tr>
