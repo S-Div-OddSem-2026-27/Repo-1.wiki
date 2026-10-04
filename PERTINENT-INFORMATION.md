@@ -8,3 +8,6 @@ PERTINENT INFORMATION
 
 
 [vijay G PERTINENT INFORMATION](https://drive.google.com/file/d/10bDEBetXhTeDEJkqIekCj1mZI7ST7tVF/view?usp=sharing)
+
+
+[vinuta pertinent information](https://docs.google.com/document/d/1Bp_I0LZR4lTGj2sAw1ddDPgQBiJhq_bX/edit?usp=drive_link&ouid=116647220494435233655&rtpof=true&sd=true)
