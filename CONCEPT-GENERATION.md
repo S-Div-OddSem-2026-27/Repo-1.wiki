@@ -33,3 +33,8 @@
 | **4** | Wing actuation | <img src="URL_HERE" width="90"><br>SG90 servo | <img src="URL_HERE" width="90"><br>MG90S servo | <img src="URL_HERE" width="90"><br>MG996R servo | <img src="URL_HERE" width="90"><br>DC generated motor | <img src="URL_HERE" width="90"><br>Linear actuator |
 | **5** | Audio response | <img src="URL_HERE" width="90"><br>Buzzer | <img src="URL_HERE" width="90"><br>mini speaker | <img src="URL_HERE" width="90"><br>DFPlayer mini+speaker | <img src="URL_HERE" width="90"><br>MP3 module | <img src="URL_HERE" width="90"><br>LS2AUDIODAC Module |
 | **6** | Power supply | <img src="URL_HERE" width="90"><br>5V adapter | <img src="URL_HERE" width="90"><br>Power bank | <img src="URL_HERE" width="90"><br>AA battery pack | <img src="URL_HERE" width="90"><br>Rechargeable battery | Hand winding dynamo |
+
+
+
+| **1** | Light detection | ![LDR](https://github.com)<br>LDR sensor | ![Photodiode](https://github.com)<br>Photodiode | ![Phototransistor](https://github.com)<br>Phototransistor | ![Light sensor](https://github.com)<br>Light sensor module | ![BH1750](https://github.com)<br>BH1750 light sensor |
+
