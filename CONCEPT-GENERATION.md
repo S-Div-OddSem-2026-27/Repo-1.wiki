@@ -178,15 +178,15 @@
     <td>6</td>
     <td>Power the system</td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_26" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/465d5530c94397952fb7c2b5e3ff0a9d1ddaa57b/adapter%205V.jpeg" width="100"><br>
       5V adapter
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_27" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/580bd28f58e49d839828dbf3522d0445533609ad/Battery.jpeg" width="100"><br>
       Battery
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_28" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/465d5530c94397952fb7c2b5e3ff0a9d1ddaa57b/power%20bank.jpeg" width="100"><br>
       Power bank
     </td>
     <td>
