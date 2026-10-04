@@ -76,15 +76,16 @@
     <td>2</td>
     <td>Processes sensor signal</td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_6" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/Arduino%20uno.jpeg" width="100"><br>
       Arduino uno
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_7" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/Arduino%20uno.jpeg" width="100"><br>
       Arduino nano
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_8" width="100"><br>
+      
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f47deceac83e49a2b835d79e49db2e9fda5de148/Arduino%20nano.jpeg" width="100"><br>
       ESP 32
     </td>
     <td>
