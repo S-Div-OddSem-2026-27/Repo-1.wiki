@@ -172,5 +172,30 @@
       <img src="YOUR_IMAGE_URL_OR_PATH_25" width="100"><br>
       LS2AUDIODAC Module
     </td>
+  
+<!-- Row 6 -->
+  <tr align="center">
+    <td>6</td>
+    <td>Power the system</td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_26" width="100"><br>
+      5V adapter
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_27" width="100"><br>
+      Battery
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_28" width="100"><br>
+      Power bank
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_29" width="100"><br>
+      USB supply
+    </td>
+    <td>
+      <img src="YOUR_IMAGE_URL_OR_PATH_30" width="100"><br>
+      Hand winding dynamo
+    </td>
   </tr>
 </table>
