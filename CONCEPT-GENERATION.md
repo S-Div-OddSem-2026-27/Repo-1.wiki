@@ -26,9 +26,11 @@
 
 
 
+# Concept Generation Matrix
+
 | Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1** | Light detection | ![LDR](https://github.com)<br>LDR sensor | ![Photodiode](https://github.com)<br>Photodiode | ![Phototransistor](https://github.com)<br>Phototransistor | ![Light sensor module](https://github.com)<br>Light sensor module | ![BH1750](https://github.com)<br>BH1750 light sensor |
+| **1** | Light detection | <img src="https://github.com/S-Div-OddSem-2026-27/Repo-1/blob/5a9f917e73fb97f8da3d0059cff0688312a98b72/LDR.jpeg?raw=true" width="90"><br>LDR sensor | <img src="https://github.com" width="90"><br>Photodiode | <img src="https://github.com" width="90"><br>Phototransistor | <img src="https://github.com" width="90"><br>Light sensor module | <img src="https://github.com" width="90"><br>BH1750 light sensor |
 | **2** | Control unit | Arduino Uno | Arduino Nano | ESP32 | ATmega328P | MTSM32 micro controller |
 | **3** | Wing mechanism | Direct servo joint | Linkage mechanism | Gear Mechanism | Pully mechanism | actuator mechanism |
 | **4** | Wing actuation | SG90 servo | MG90S servo | MG996R servo | DC generated motor | Linear actuator |
