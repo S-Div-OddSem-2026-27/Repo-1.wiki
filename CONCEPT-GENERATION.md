@@ -165,7 +165,7 @@
       Voice module
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_24" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/1014b08a4a9c7a3be67d400edc0ac45526993981/MP3%20module.jpeg" width="100"><br>
       MP3 module
     </td>
     <td>
