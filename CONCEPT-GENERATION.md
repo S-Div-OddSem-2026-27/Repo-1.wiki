@@ -153,15 +153,15 @@
     <td>5</td>
     <td>Give voice response</td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_21" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/f8dc91e7997a744391e74b3ba5f495dbf8267a86/DFPlayer%20mimi+speaker.jpeg" width="100"><br>
       DFPlayer mini + speaker
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_22" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/d69aea7630dd0f9c2e62c8dfc236e6e31b33e9bc/buzzer.jpeg" width="100"><br>
       Buzzer
     </td>
     <td>
-      <img src="YOUR_IMAGE_URL_OR_PATH_23" width="100"><br>
+      <img src="https://raw.githubusercontent.com/S-Div-OddSem-2026-27/Repo-1/d69aea7630dd0f9c2e62c8dfc236e6e31b33e9bc/voice%20module.jpeg" width="100"><br>
       Voice module
     </td>
     <td>
