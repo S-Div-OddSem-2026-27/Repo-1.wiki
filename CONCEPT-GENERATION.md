@@ -25,7 +25,8 @@
 
 | Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | MEANS 5 |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| **1** | Detects light | ![LDR](URL_HERE)<br>LDR | ![photodiode](URL_HERE)<br>photodiode | ![Phototransistor](URL_HERE)<br>Phototransistor | ![Light sensor module](URL_HERE)<br>Light sensor module | ![BH1750](URL_HERE)<br>BH1750 light sensor |
+| **1** | Detects light | ![LDR](URL_HERE)<br>LDR | ![photodiode](https://github.com/user-attachments/assets/8bb60df8-9dd2-4d43-863a-3b31a31c28a0" />
+)![alt](url)<br>photodiode | ![Phototransistor](URL_HERE)<br>Phototransistor | ![Light sensor module](URL_HERE)<br>Light sensor module | ![BH1750](URL_HERE)<br>BH1750 light sensor |
 | **2** | Processes sensor signal | ![Arduino uno](URL_HERE)<br>Arduino uno | ![Arduino nano](URL_HERE)<br>Arduino nano | ![ESP 32](URL_HERE)<br>ESP 32 | ![Raspberry Pi Pico](URL_HERE)<br>Raspberry Pi Pico | ![MTSM32](URL_HERE)<br>MTSM32 micro contr |
 | **3** | Move the vampire wings | ![DC generated motor](URL_HERE)<br>DC generated motor | ![Servo motor](URL_HERE)<br>Servo motor | ![Stepper motor](URL_HERE)<br>Stepper motor | ![Continuous rotation](URL_HERE)<br>Continuous rotation servo | ![Linear actuator](URL_HERE)<br>Linear actuator |
 | **4** | Connect wings | ![pin hinge](URL_HERE)<br>pin hinge | ![Ball joint](URL_HERE)<br>Ball joint | ![Flexible joint](URL_HERE)<br>Flexible joint | ![Metal hinge](URL_HERE)<br>Metal hinge | ![Magnetic joint](URL_HERE)<br>Magnetic joint |
@@ -44,3 +45,5 @@
 
 
 <img width="1113" height="683" alt="flowchart" src="https://github.com/user-attachments/assets/213079f8-a8c2-4de3-b7a6-82694463e146" />
+
+<img width="535" height="257" alt="photodiode" src="https://github.com/user-attachments/assets/8bb60df8-9dd2-4d43-863a-3b31a31c28a0" />
