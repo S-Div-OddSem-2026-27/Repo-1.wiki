@@ -23,14 +23,17 @@
 
 
 
-| Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 | MEANS 5 |
-| :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| **1** | Detects light | ![LDR](URL_HERE)<br>LDR | ![photodiode](https://github.com/user-attachments/assets/8bb60df8-9dd2-4d43-863a-3b31a31c28a0" />
-)![alt](url)<br>photodiode | ![Phototransistor](URL_HERE)<br>Phototransistor | ![Light sensor module](URL_HERE)<br>Light sensor module | ![BH1750](URL_HERE)<br>BH1750 light sensor |
-| **2** | Processes sensor signal | ![Arduino uno](URL_HERE)<br>Arduino uno | ![Arduino nano](URL_HERE)<br>Arduino nano | ![ESP 32](URL_HERE)<br>ESP 32 | ![Raspberry Pi Pico](URL_HERE)<br>Raspberry Pi Pico | ![MTSM32](URL_HERE)<br>MTSM32 micro contr |
-| **3** | Move the vampire wings | ![DC generated motor](URL_HERE)<br>DC generated motor | ![Servo motor](URL_HERE)<br>Servo motor | ![Stepper motor](URL_HERE)<br>Stepper motor | ![Continuous rotation](URL_HERE)<br>Continuous rotation servo | ![Linear actuator](URL_HERE)<br>Linear actuator |
-| **4** | Connect wings | ![pin hinge](URL_HERE)<br>pin hinge | ![Ball joint](URL_HERE)<br>Ball joint | ![Flexible joint](URL_HERE)<br>Flexible joint | ![Metal hinge](URL_HERE)<br>Metal hinge | ![Magnetic joint](URL_HERE)<br>Magnetic joint |
-| **5** | Give voice response | ![DFPlayer](URL_HERE)<br>DFPlayer mini + speaker | ![Buzzer](URL_HERE)<br>Buzzer | ![Voice module](URL_HERE)<br>Voice module | ![MP3 module](URL_HERE)<br>MP3 module | ![LS2AUDIODAC](URL_HERE)<br>LS2AUDIODAC Mod |
+
+
+| Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
+| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | Light detection | <img src="URL_HERE" width="90"><br>LDR sensor | <img src="URL_HERE" width="90"><br>Photodiode | <img src="URL_HERE" width="90"><br>Phototransistor | <img src="URL_HERE" width="90"><br>Light sensor module | <img src="URL_HERE" width="90"><br>BH1750 light sensor |
+| **2** | Control unit | <img src="URL_HERE" width="90"><br>Arduino Uno | <img src="URL_HERE" width="90"><br>Arduino Nano | <img src="URL_HERE" width="90"><br>ESP32 | <img src="URL_HERE" width="90"><br>ATmega328P | <img src="URL_HERE" width="90"><br>MTSM32 micro controller |
+| **3** | Wing mechanism | Direct servo joint | Linkage mechanism | Gear Mechanism | Pully mechanism | actuator mechanism |
+| **4** | Wing actuation | <img src="URL_HERE" width="90"><br>SG90 servo | <img src="URL_HERE" width="90"><br>MG90S servo | <img src="URL_HERE" width="90"><br>MG996R servo | <img src="URL_HERE" width="90"><br>DC generated motor | <img src="URL_HERE" width="90"><br>Linear actuator |
+| **5** | Audio response | <img src="URL_HERE" width="90"><br>Buzzer | <img src="URL_HERE" width="90"><br>mini speaker | <img src="URL_HERE" width="90"><br>DFPlayer mini+speaker | <img src="URL_HERE" width="90"><br>MP3 module | <img src="URL_HERE" width="90"><br>LS2AUDIODAC Module |
+| **6** | Power supply | <img src="URL_HERE" width="90"><br>5V adapter | <img src="URL_HERE" width="90"><br>Power bank | <img src="URL_HERE" width="90"><br>AA battery pack | <img src="URL_HERE" width="90"><br>Rechargeable battery | Hand winding dynamo |
+
 
 
 
