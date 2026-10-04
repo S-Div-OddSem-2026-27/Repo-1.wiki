@@ -11,3 +11,8 @@ PERTINENT INFORMATION
 
 
 [vinuta pertinent information](https://docs.google.com/document/d/1Bp_I0LZR4lTGj2sAw1ddDPgQBiJhq_bX/edit?usp=drive_link&ouid=116647220494435233655&rtpof=true&sd=true)
+
+
+[GAGAN PERTINENT INFORMATION](https://docs.google.com/document/d/1WCVqmSXjBsbDIRs9JrLqFa8jpFv9d8nz/edit?usp=sharing&ouid=111858347029398270396&rtpof=true&sd=true)
+
+
