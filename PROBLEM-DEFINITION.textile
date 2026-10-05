@@ -1,55 +1,5 @@
 	
-PROBLEM DEFINITION	
-Objectives :	
-	
-1)Mimic nocturnal survival  mechanics : Replicate a real life bat body structure using lightweight, customized 3D printed	
-wings to hide the body when light is detected.	
-2)Fast Action:Make the wings snap closed the exact moment the flashlight hits the sensor	
-3)Loud and clear voice: The voice lines must be clear and easy to hear throught the base	
-4)Move smoothly:The wings must open and close gracefully without jerkiness or shaking	
-5)Stay compact:The entire bot must stay small enough to sit comfortably on a desk	
-	
-Constraints:	
-1)Size limit: The entire robot including base,body and and fully open wings, must  stay completely inside a	
-1foot*1foot*1foot space	
-2)No direct servo power from Arduino:The two wings cannot take power from the Arduino's 5V pin.They must plug 	
-straight into the battery line because they pull too much electricity when moving and will burn out the Arduino.	
-3)Featherweight Wings:Each 3D printed wing must weigh less than 35 grams.If the wings are too heavy, the small	
-motors will fail to lift them	
-4)Safe Wire pathways:All the wires inside the body must follow smooth paths without sharp bends.Wires running up	
-to the shoulders the moving wing joints where they csn get crushed or chopped.	
-5)Signal protection:The code must include a strict threshold zone to prevent the wings from rapidly flapping back and 	
-forth if the flashlight beam wavers.	
-	
-Functions:	
-1)Scans the room for flashlight:The LDR light sensor constantly checks the room's brightness,acting like the robot's	
- eyes to look for a flashlight beam	
-2)Hides its body instantly:the moment a flashlight hits the sensor,the computer brain commands the two shoulder 	
-to smoothly sweep both wings forward until they meet in the middle,completely blocking the face.	
-3)Plays dramatic dialogue:While the wings are closing, the sound board instantly triggers a voicw track through the	
-the mini speaker,playing custom clips of the bot complaining about the blinding light.	
-4)Activates spooky eye lights:The compter brain turns on the red LEDs in the eyes,making them glow menacingly 	
-from behind the protective wing shields.	
-5)Maintains a guard position:As long as the flashlight stays turned on the motors hold their positions tightly, keeping	
-the wings locked shut to trap the light.	
-	
-Problem Definition	
-The problem:	
-Traditional robots are engineered to be helpful,efficient,and complete practical tasks.However,this creates a boring	
-design landscape.There is a lack of entertaining,self defeating system that exists solely to fight their own inputs and	
-aggressively accomplish absolutely nothing.	
-The ironic twist:	
-For a vampire,light is a deadly threat.But for the robot,light is a harmless environmental signal .By building a robot that	
-thinks it's a vampire, we create an engineering paradox.	
-The solution:	
-this project solves the problem by creating a completely Useless Vampire Action Figure that fits inside a 1foot x 1foot 	
-space	
-The bot uses an LDR  light sensor on its forehead to monitor the room.The instant a human shines flashlight on it,	
-It activates its internal computer brai, draws current spike from its battery,and spins two shoulder motors to slam	
-its wings shut over its face 	
-Simultaneously,it forces a DFPlayer Mini sund card to use energy screaming dialue clips though a speaker while 	
-flashing red LED eyes.The moment the human turns flashlight off,the bot wastes more energy to open its wings back 	
-and laugh menacingly.	
+
 	
 	
 	
