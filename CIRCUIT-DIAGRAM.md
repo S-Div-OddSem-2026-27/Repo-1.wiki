@@ -1,0 +1,1 @@
+[text](file:///C:/Users/HP/Downloads/vampire_bot_breadboard_circuit_diagram.html)
